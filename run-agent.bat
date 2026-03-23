@@ -1,0 +1,3 @@
+@echo off
+cd /d C:\Users\Araly\life\projects\clm-readme-generator
+claude --model claude-sonnet-4-20250514 --dangerously-skip-permissions --strict-mcp-config --mcp-config C:\Users\Araly\life\resources\agent-mcp-config.json --append-system-prompt "You are a coding agent for CLM Studios. Read PRD.md and build according to it. Log progress to SESSION-LOG.md. If stuck after 2 attempts, log the error and STOP." -p "Read PRD.md and begin building. Implement everything according to the PRD. Create the GitHub repo with 'gh repo create clm-studios/clm-readme-generator --public --source=. --push'. When done, commit and push to master."

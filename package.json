@@ -1,0 +1,18 @@
+{
+  "name": "clm-readme-generator",
+  "version": "1.0.0",
+  "description": "A simple CLI tool to generate styled README.md files for CLM Studios projects",
+  "main": "bin/clm-readme.js",
+  "bin": {
+    "clm-readme": "./bin/clm-readme.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["readme", "generator", "cli", "clm-studios"],
+  "author": "CLM Studios",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
